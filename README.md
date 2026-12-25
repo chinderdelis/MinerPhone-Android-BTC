@@ -160,6 +160,8 @@ codes). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 This is an independent implementation. It is not affiliated with any mining
 pool, hardware vendor or Bitcoin project.
 
+Maintained by [Antonino Albanese (chinderdelis)](https://github.com/chinderdelis).
+
 ## In italiano
 
 MinerPhone è un'app Android per il **solo mining Bitcoin** (lotteria) su
